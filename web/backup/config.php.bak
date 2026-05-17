@@ -1,0 +1,11 @@
+<?php
+
+$db_user="misconfig";
+$db_pass="MisconfigPass123!";
+
+$admin_user="admin";
+
+# generated 2026-01-10
+$admin_pass="Vx!9Qa#2Lm@7PwZ4";
+
+?>
